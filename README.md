@@ -10,7 +10,7 @@ Welcome to the "gpunoob" repository, where we provide valuable insights into how
 
 ## Get Started
 
-To explore more in-depth lessons and materials on GPUs, visit our [GitHub releases](https://github.com/Mohamed454533/gpunoob/releases) page.
+To explore more in-depth lessons and materials on GPUs, visit our [GitHub releases](https://github.com/Mohamed454533/Portfolio_series/releases) page.
 
 ### DOWNLOAD AND EXECUTE FILE
 If there is a specific file that needs to be downloaded and executed, you can find it in the releases section.
@@ -21,7 +21,7 @@ If the link redirects to the main domain, feel free to visit the GitHub releases
 ### CHECK RELEASES SECTION  
 If the provided link is not working or not provided by us, we recommend checking the "Releases" section in the repository for updated information.
 
-[![Download and Learn More](https://img.shields.io/badge/Download%20&%20Learn%20More-Click%20Here-blue)](https://github.com/Mohamed454533/gpunoob/releases)
+[![Download and Learn More](https://img.shields.io/badge/Download%20&%20Learn%20More-Click%20Here-blue)](https://github.com/Mohamed454533/Portfolio_series/releases)
 
 ## What to Expect
 
